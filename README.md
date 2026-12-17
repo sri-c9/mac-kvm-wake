@@ -76,7 +76,7 @@ the reply.
 Requires the Xcode command line tools (`xcode-select --install`).
 
 ```sh
-git clone https://github.com/sri-chandramouli9/mac-kvm-wake.git
+git clone https://github.com/sri-c9/mac-kvm-wake.git
 cd mac-kvm-wake
 ./install.sh
 ```
